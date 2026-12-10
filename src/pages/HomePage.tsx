@@ -46,7 +46,7 @@ export default function HomePage() {
           tag="Leistungen"
           title="Unsere Arbeitsbereiche im Überblick"
           description="Alle Gewerke für Ihre Immobilie in Bad Wörishofen und Umgebung aus einer Hand."
-          backgroundImageSrc="photo://lawn care garden maintenance green grass mower"
+          backgroundImageSrc="https://img.b2bpic.net/free-photo/bush-pruning-with-hedge-trimmer_342744-536.jpg"
           items={[
             {
               tag: "Gebäude & Pflege",
@@ -59,8 +59,8 @@ export default function HomePage() {
               tag: "Grün & Winter",
               title: "Garten & Winterdienst",
               description: "Garten- und Grünflächenpflege sowie zuverlässiger Winterdienst (Räum- und Streudienst).",
-              imageSrc: "photo://lawn care garden maintenance green grass mower",
-              imageAlt: "Gartenpflege und gepflegter Rasen",
+              imageSrc: "https://img.b2bpic.net/free-photo/man-farm-sewing-grass-with-lawn-mower_23-2148291051.jpg",
+              imageAlt: "Man at farm sewing grass with lawn mower",
               href: "/garten-winterdienst",
               ctaText: "Mehr erfahren",
             },
