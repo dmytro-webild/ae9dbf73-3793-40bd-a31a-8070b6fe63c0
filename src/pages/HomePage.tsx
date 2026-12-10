@@ -6,36 +6,36 @@ import LoaderChipFill from "@/components/loaders/LoaderChipFill";
 export default function HomePage() {
   return (
     <>
-      <ScrollToneBackdrop
+      <ScrollToneBackdrop />
 
-      />
-
-      <LoaderChipFill
-        label="Daniel Gunia"
-      />
+      <LoaderChipFill label="Daniel Gunia" />
 
       <div id="home" data-webild-section="HeroBoardFrame" data-webild-section-id="HeroBoardFrame-1" data-section="home">
         <HeroBoardFrame
           className="bg-transparent"
           tag="Zuverlässig & Termintreu"
-          title="Hausmeister, Garten- und Bauservice"
-          description="Fachgerechte Pflege, Erdarbeiten und Montage im Unterallgäu. Ihr Ansprechpartner in Bad Wörishofen."
+          title="Hausmeister-, Garten- und Bauservice"
+          description="Fachgerechte Objektbetreuung, Gartenpflege, Erdarbeiten und Montage im Unterallgäu. Ihr Partner in Bad Wörishofen."
           primaryButton={{
             text: "Anfrage senden",
-            href: "#services"
+            href: "/kontakt",
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/aerial-view-lush-green-lawn-bordered-by-dense-forest_1308-189497.jpg"
-          imageAlt="aerial view of green lawn and forest"
+          secondaryButton={{
+            text: "Jetzt anrufen",
+            href: "tel:+4917641625877",
+          }}
+          imageSrc="https://img.b2bpic.net/free-photo/city-park_1127-3451.jpg"
+          imageAlt="city park"
           introDelay={1.2}
           kpis={[
             {
               label: "Einsatzgebiet",
-              value: "86825"
+              value: "86825",
             },
             {
               label: "Erreichbarkeit",
-              value: "Mo–Sa"
-            }
+              value: "Mo–Sa",
+            },
           ]}
         />
       </div>
@@ -45,37 +45,40 @@ export default function HomePage() {
           className="bg-transparent"
           tag="Leistungen"
           title="Unsere Arbeitsbereiche im Überblick"
-          description="Alle Gewerke für Ihre Immobilie in Bad Wörishofen aus einer Hand."
-          backgroundImageSrc="https://img.b2bpic.net/free-photo/full-shot-man-driving-lawn-mower_23-2149382194.jpg"
+          description="Alle Gewerke für Ihre Immobilie in Bad Wörishofen und Umgebung aus einer Hand."
+          backgroundImageSrc="https://img.b2bpic.net/free-photo/bush-pruning-with-hedge-trimmer_342744-536.jpg"
           items={[
             {
               tag: "Gebäude & Pflege",
               title: "Hausmeister & Reinigung",
-              description: "Hausmeisterdienst, Objektbetreuung sowie Dach- und Dachrinnenreinigung.",
-              tags: [
-                "Objektbetreuung",
-                "Dachrinnen"
-              ]
+              description: "Hausmeisterdienst, Objektbetreuung sowie fachgerechte Dach- und Dachrinnenreinigung.",
+              href: "/hausmeister-reinigung",
+              ctaText: "Mehr erfahren",
             },
             {
+              tag: "Grün & Winter",
               title: "Garten & Winterdienst",
-              description: "Gartenpflege, Grünflächenbetreuung sowie professioneller Räum- und Streudienst.",
-              imageSrc: "https://img.b2bpic.net/free-photo/carpenter-process-professional-tool-precision-drilling-wood_169016-12935.jpg",
-              imageAlt: "wooden bench on checkered stone patio"
+              description: "Garten- und Grünflächenpflege sowie zuverlässiger Winterdienst (Räum- und Streudienst).",
+              imageSrc: "https://img.b2bpic.net/free-photo/man-farm-sewing-grass-with-lawn-mower_23-2148291051.jpg",
+              imageAlt: "Man at farm sewing grass with lawn mower",
+              href: "/garten-winterdienst",
+              ctaText: "Mehr erfahren",
             },
             {
+              tag: "Erde & Pflaster",
               title: "Erd- & Pflasterarbeiten",
               description: "Bagger- und Erdbewegungsarbeiten sowie Pflasterarbeiten im Gartenbereich.",
-              tags: [
-                "Baggerarbeiten",
-                "Pflasterbau"
-              ]
+              href: "/erd-pflasterarbeiten",
+              ctaText: "Mehr erfahren",
             },
             {
+              tag: "Bau & Montage",
               title: "Bau & Montage",
-              description: "Trockenbau, Bodenlegerarbeiten, Montage von Baufertigteilen und Abbruch.",
-              imageSrc: "https://img.b2bpic.net/free-photo/full-shot-construction-worker-holding-tool_23-2149328045.jpg",
-              imageAlt: "Full shot construction worker holding tool"
+              description: "Trockenbau, Bodenleger, Montage von Baufertigteilen, Abbruch, Gerüst-Montage & Kleintransporte.",
+              imageSrc: "https://img.b2bpic.net/free-photo/heavy-machinery-used-construction-industry-engineering_23-2151307779.jpg",
+              imageAlt: "Heavy machinery used in construction industry and engineering",
+              href: "/bau-montage",
+              ctaText: "Mehr erfahren",
             },
             {
               title: "Erreichbarkeit",
@@ -83,24 +86,27 @@ export default function HomePage() {
               rows: [
                 {
                   label: "Telefon",
-                  value: "Direktruf"
+                  value: "0176 41625877 anrufen",
+                  href: "tel:+4917641625877",
                 },
                 {
                   label: "WhatsApp",
-                  value: "Verfügbar"
+                  value: "Nachricht schreiben",
+                  href: "https://wa.me/4917641625877",
+                  target: "_blank",
                 },
                 {
                   label: "Öffnungszeiten",
-                  value: "Mo–Sa 8–17"
-                }
-              ]
+                  value: "Mo–Sa 8–17 Uhr",
+                },
+              ],
             },
             {
               title: "Einsatzort",
               description: "Fachgerechte Ausführung direkt vor Ort im Allgäu.",
               value: "86825",
-              valueLabel: "Bad Wörishofen"
-            }
+              valueLabel: "Bad Wörishofen",
+            },
           ]}
         />
       </div>

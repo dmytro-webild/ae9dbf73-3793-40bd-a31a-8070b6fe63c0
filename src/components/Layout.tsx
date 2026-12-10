@@ -11,28 +11,32 @@ export default function Layout() {
           navItems={[
             {
               name: "Start",
-              href: "#home"
+              href: "/"
             },
             {
               name: "Hausmeister & Reinigung",
-              href: "#services"
+              href: "/hausmeister-reinigung"
             },
             {
               name: "Garten & Winterdienst",
-              href: "#services"
+              href: "/garten-winterdienst"
             },
             {
               name: "Erd- & Pflasterarbeiten",
-              href: "#services"
+              href: "/erd-pflasterarbeiten"
             },
             {
               name: "Bau & Montage",
-              href: "#services"
+              href: "/bau-montage"
+            },
+            {
+              name: "Kontakt",
+              href: "/kontakt"
             }
           ]}
           cta={{
             text: "Jetzt anrufen",
-            href: "tel:0176 41625877"
+            href: "tel:+4917641625877"
           }}
           introDelay={1.2}
         />
@@ -71,14 +75,14 @@ export default function Layout() {
               links: [
                 {
                   text: "Start",
-                  href: "#home"
+                  href: "/"
                 },
                 {
-                  text: "Übersicht",
-                  href: "#services"
+                  text: "Kontakt",
+                  href: "/kontakt"
                 },
                 {
-                  text: "Anfrage",
+                  text: "Anfrage senden",
                   href: "/kontakt"
                 }
               ]
@@ -87,15 +91,15 @@ export default function Layout() {
               title: "Kontakt",
               links: [
                 {
-                  text: "0176 41625877",
-                  href: "tel:0176 41625877"
+                  text: "0176 41625877 anrufen",
+                  href: "tel:+4917641625877"
                 },
                 {
-                  text: "danielguni@gmail.com",
-                  href: "mailto:danielguni@gmail.com"
+                  text: "WhatsApp senden",
+                  href: "https://wa.me/4917641625877"
                 },
                 {
-                  text: "Alpenstraße 34, 86825 Bad Wörishofen",
+                  text: "Bad Wörishofen",
                   href: "/kontakt"
                 }
               ]
