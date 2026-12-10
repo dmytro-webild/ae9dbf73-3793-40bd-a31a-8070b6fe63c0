@@ -3,11 +3,14 @@ import NavbarFloatingPill from "@/components/navbars/NavbarFloatingPill";
 import FooterTrayWordmark from "@/components/sections/footer/FooterTrayWordmark";
 
 export default function Layout() {
+  const logoUrl = "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796891979322-ajm3i5ta.png";
+
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="chip" data-card="tray" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarFloatingPill
           brand="Daniel Gunia"
+          logoSrc={logoUrl}
           navItems={[
             {
               name: "Start",
@@ -47,6 +50,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterTrayWordmark
           brand="Daniel Gunia"
+          logoSrc={logoUrl}
           wordmark="Daniel Gunia"
           columns={[
             {
@@ -88,7 +92,7 @@ export default function Layout() {
               ]
             },
             {
-              title: "Kontakt",
+              title: "Kontakt & Zeiten",
               links: [
                 {
                   text: "0176 41625877 anrufen",
@@ -97,6 +101,10 @@ export default function Layout() {
                 {
                   text: "WhatsApp senden",
                   href: "https://wa.me/4917641625877"
+                },
+                {
+                  text: "Mo–Sa 8:00–17:00 Uhr",
+                  href: "/kontakt"
                 },
                 {
                   text: "Bad Wörishofen",

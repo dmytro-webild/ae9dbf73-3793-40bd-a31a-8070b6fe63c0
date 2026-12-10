@@ -162,7 +162,7 @@ const FeaturesBentoWidgets = ({ ariaLabel, tag, title, description, items, backg
                       variants={{ hidden: { scale: 1.18 }, shown: { scale: 1, transition: { duration: 1.4, ease: [0.22, 1, 0.36, 1], delay: (index % 3) * 0.1 } } }}
                       className="absolute inset-0 -z-2 size-full object-cover"
                     />
-                    <div aria-hidden="true" className="absolute inset-0 -z-1 bg-linear-to-b from-black/75 via-black/40 to-black/75" />
+                    <div aria-hidden="true" className="absolute inset-0 -z-1 bg-linear-to-b from-black/60 via-transparent to-black/70 pointer-events-none" />
                   </>
                 )}
                 {item.tag && (
@@ -222,10 +222,10 @@ const FeaturesBentoWidgets = ({ ariaLabel, tag, title, description, items, backg
                         );
                       }
                       return (
-                        <div key={rowIndex} className="flex items-center justify-between gap-[16px] rounded-[var(--radius-image)] bg-card/90 px-[16px] py-[14px] text-left text-card-foreground">
-                          <p className="min-w-0 text-[length:var(--text-body)] leading-[1.4] [overflow-wrap:anywhere]">{row.label}</p>
+                        <div key={rowIndex} className="flex items-center justify-between gap-[16px] rounded-[var(--radius-image)] bg-white px-[16px] py-[14px] text-left text-[#2B2B2B] shadow-xs">
+                          <p className="min-w-0 font-medium text-[length:var(--text-body)] leading-[1.4] [overflow-wrap:anywhere] text-[#2B2B2B]">{row.label}</p>
                           {row.value && (
-                            <p className="shrink-0 whitespace-nowrap rounded-full bg-background px-[10px] py-[2px] text-[length:var(--text-small)] leading-[1.5] text-foreground">
+                            <p className="shrink-0 whitespace-nowrap rounded-full bg-slate-100 px-[10px] py-[4px] text-[length:var(--text-small)] font-semibold leading-[1.5] text-[#2B2B2B]">
                               {row.value}
                             </p>
                           )}
