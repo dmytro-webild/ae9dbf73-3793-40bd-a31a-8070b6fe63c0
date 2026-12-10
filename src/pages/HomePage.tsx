@@ -13,13 +13,15 @@ export default function HomePage() {
       {/* Top Logo Banner */}
       <div className="w-full bg-white pt-[5.25rem] pb-4 sm:pb-6 border-b border-border/40 shadow-xs">
         <div className="w-full max-w-[900px] mx-auto px-4 flex justify-center items-center">
-          <a href="/" title="Daniel Gunia Hausmeister- & Gartenservice" className="block w-full">
-            <img
-              src="https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796891979322-ajm3i5ta.png"
-              alt="Daniel Gunia Hausmeister- & Gartenservice Logo"
-              className="w-full h-auto max-w-[900px] object-contain mx-auto"
-              loading="eager"
-            />
+          <a href="/" title="Daniel Gunia Hausmeister- & Gartenservice" className="block w-full max-w-[650px] mx-auto">
+            <div className="relative w-full aspect-[3.2/1] overflow-hidden">
+              <img
+                src="https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796891979322-ajm3i5ta.png"
+                alt="Daniel Gunia Hausmeister- & Gartenservice Logo"
+                className="absolute max-w-none w-[119%] h-auto left-[-9.5%] top-[-9.5%] object-contain"
+                loading="eager"
+              />
+            </div>
           </a>
         </div>
       </div>

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "motion/react";
-import { Phone, MessageSquare, Clock, MapPin, Send, CheckCircle2, AlertCircle } from "lucide-react";
+import { Phone, MessageSquare, Clock, MapPin, Mail, Send, CheckCircle2, AlertCircle } from "lucide-react";
 import MakroTitle from "@/components/kit/MakroTitle";
 import { useSiteForm } from "@/components/kit/submitForm";
 
@@ -88,6 +88,29 @@ export default function KontaktPage() {
                 </div>
               </a>
 
+              <a
+                href="mailto:danielguni@gmail.com"
+                className="group flex items-center gap-[1rem] rounded-[var(--radius-image)] bg-white/10 p-[1rem] text-white transition-all hover:bg-accent hover:text-accent-foreground"
+              >
+                <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-accent text-accent-foreground transition-colors group-hover:bg-deep group-hover:text-white">
+                  <Mail className="size-5" />
+                </div>
+                <div>
+                  <p className="text-[length:var(--text-small)] opacity-80">E-Mail</p>
+                  <p className="font-semibold text-[length:var(--text-body)]">danielguni@gmail.com</p>
+                </div>
+              </a>
+
+              <div className="flex items-center gap-[1rem] rounded-[var(--radius-image)] bg-white/10 p-[1rem] text-white">
+                <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-accent text-accent-foreground">
+                  <MapPin className="size-5" />
+                </div>
+                <div>
+                  <p className="text-[length:var(--text-small)] opacity-80">Adresse</p>
+                  <p className="font-semibold text-[length:var(--text-body)]">Alpenstraße 34, 86825 Bad Wörishofen</p>
+                </div>
+              </div>
+
               <div className="flex items-center gap-[1rem] rounded-[var(--radius-image)] bg-white p-[1rem] text-[#2B2B2B] shadow-xs">
                 <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-[#1F4A63]/10 text-[#1F4A63]">
                   <Clock className="size-5" />
@@ -95,16 +118,6 @@ export default function KontaktPage() {
                 <div>
                   <p className="text-[length:var(--text-small)] font-medium text-[#2B2B2B]/75">Öffnungszeiten</p>
                   <p className="font-semibold text-[length:var(--text-body)] text-[#2B2B2B]">Mo–Sa 8:00–17:00 Uhr</p>
-                </div>
-              </div>
-
-              <div className="flex items-center gap-[1rem] rounded-[var(--radius-image)] bg-white/5 p-[1rem] text-white">
-                <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-white/10">
-                  <MapPin className="size-5 text-accent" />
-                </div>
-                <div>
-                  <p className="text-[length:var(--text-small)] opacity-80">Einsatzgebiet</p>
-                  <p className="font-semibold text-[length:var(--text-body)]">86825 Bad Wörishofen & Umgebung</p>
                 </div>
               </div>
             </div>
@@ -225,11 +238,10 @@ export default function KontaktPage() {
                 </div>
 
                 <div className="text-[length:var(--text-small)] text-muted-foreground">
-                  Mit dem Absenden erklären Sie sich mit unserer{" "}
-                  <a href="/datenschutz" className="underline hover:text-foreground">
+                  Ihre Angaben werden nur zur Bearbeitung Ihrer Anfrage verwendet. Mehr in der{" "}
+                  <a href="/datenschutz" className="underline hover:text-foreground font-medium">
                     Datenschutzerklärung
-                  </a>{" "}
-                  einverstanden.
+                  </a>.
                 </div>
 
                 <button
@@ -245,6 +257,47 @@ export default function KontaktPage() {
           </div>
         </motion.div>
       </div>
+
+      {/* OpenStreetMap Map Section */}
+      <motion.div
+        initial={{ opacity: 0, y: 32 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ ...spring, delay: 0.3 }}
+        className="mx-auto mt-[clamp(2.5rem,5vw,4rem)] w-[var(--container)] overflow-hidden rounded-[var(--radius-card)] bg-card p-[clamp(1rem,2vw,1.5rem)] text-card-foreground ring-1 ring-border shadow-sm"
+      >
+        <div className="mb-[1rem] flex flex-wrap items-center justify-between gap-[1rem]">
+          <div>
+            <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[1.3] text-foreground">
+              Standort & Anfahrt
+            </h3>
+            <p className="text-[length:var(--text-small)] text-muted-foreground">
+              Alpenstraße 34, 86825 Bad Wörishofen
+            </p>
+          </div>
+          <a
+            href="https://www.openstreetmap.org/?mlat=48.0063&mlon=10.5960#map=16/48.0063/10.5960"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-secondary btn-sm inline-flex items-center gap-[0.5rem]"
+          >
+            <MapPin className="size-4" />
+            Größere Karte anzeigen
+          </a>
+        </div>
+        <div className="relative w-full h-[380px] overflow-hidden rounded-[var(--radius-image)] border border-border">
+          <iframe
+            title="OpenStreetMap Standort Bad Wörishofen"
+            width="100%"
+            height="100%"
+            frameBorder="0"
+            scrolling="no"
+            marginHeight={0}
+            marginWidth={0}
+            src="https://www.openstreetmap.org/export/embed.html?bbox=10.5840%2C48.0000%2C10.6080%2C48.0120&amp;layer=mapnik&amp;marker=48.0063%2C10.5960"
+            className="size-full border-0"
+          />
+        </div>
+      </motion.div>
     </div>
   );
 }

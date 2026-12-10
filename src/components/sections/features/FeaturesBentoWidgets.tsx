@@ -3,7 +3,6 @@ import { motion, useInView, useReducedMotion, type Variants } from "motion/react
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useImageReady } from "@/components/kit/kitMotion";
-import MakroCounter from "@/components/kit/MakroCounter";
 import MakroTitle from "@/components/kit/MakroTitle";
 import Media, { MotionMedia } from "@/components/kit/Media";
 
@@ -193,10 +192,9 @@ const FeaturesBentoWidgets = ({ ariaLabel, tag, title, description, items, backg
                     variants={{ hidden: { opacity: 0, y: 24 }, shown: { opacity: 1, y: 0, transition: { ...reveal, delay: 0.3 } } }}
                     className="mt-auto flex w-full max-w-[22rem] flex-col items-center gap-[6px] pt-[28px]"
                   >
-                    <MakroCounter
-                      value={item.value}
-                      className="whitespace-nowrap font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] leading-[1.05] tracking-[var(--heading-tracking)]"
-                    />
+                    <p className="whitespace-nowrap font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] leading-[1.05] tracking-[var(--heading-tracking)]">
+                      {item.value}
+                    </p>
                     {item.valueLabel && <p className={cn("text-[length:var(--text-body)] leading-[1.4]", photo ? "text-white/60" : "text-deep-foreground/60")}>{item.valueLabel}</p>}
                   </motion.div>
                 ) : rows.length > 0 ? (
