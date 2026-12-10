@@ -1,0 +1,5 @@
+src/components/Layout.tsx
+src/components/sections/features/FeaturesBentoWidgets.tsx
+src/components/sections/footer/FooterTrayWordmark.tsx
+src/components/sections/hero/HeroBoardFrame.tsx
+src/pages/HomePage.tsx
