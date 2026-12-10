@@ -80,6 +80,14 @@ export default function GartenWinterdienstPage() {
               Pünktliche Schneeräumung und Streudienst bei Frost und Eisglätte. Wir halten Gehwege, Zufahrten, Parkplätze und Treppenanlagen im Rahmen der gesetzlichen Verkehrssicherungspflicht verlässlich frei und sicher befahr- sowie begehbar.
             </p>
           </div>
+          <div className="relative mt-[1.5rem] overflow-hidden rounded-[var(--radius-image)] border border-border/50">
+            <img
+              src="https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796891979324-9fou91b0.png"
+              alt="Rasentraktor mit Schneeschild für den Winterdienst in Bad Wörishofen"
+              className="h-[220px] sm:h-[260px] w-full object-cover"
+              loading="lazy"
+            />
+          </div>
         </motion.article>
       </div>
 

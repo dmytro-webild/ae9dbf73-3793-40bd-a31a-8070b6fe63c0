@@ -88,13 +88,13 @@ export default function KontaktPage() {
                 </div>
               </a>
 
-              <div className="flex items-center gap-[1rem] rounded-[var(--radius-image)] bg-white/5 p-[1rem] text-white">
-                <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-white/10">
-                  <Clock className="size-5 text-accent" />
+              <div className="flex items-center gap-[1rem] rounded-[var(--radius-image)] bg-white p-[1rem] text-[#2B2B2B] shadow-xs">
+                <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-[#1F4A63]/10 text-[#1F4A63]">
+                  <Clock className="size-5" />
                 </div>
                 <div>
-                  <p className="text-[length:var(--text-small)] opacity-80">Öffnungszeiten</p>
-                  <p className="font-semibold text-[length:var(--text-body)]">Montag – Samstag: 8:00 – 17:00 Uhr</p>
+                  <p className="text-[length:var(--text-small)] font-medium text-[#2B2B2B]/75">Öffnungszeiten</p>
+                  <p className="font-semibold text-[length:var(--text-body)] text-[#2B2B2B]">Mo–Sa 8:00–17:00 Uhr</p>
                 </div>
               </div>
 

@@ -10,9 +10,23 @@ export default function HomePage() {
 
       <LoaderChipFill label="Daniel Gunia" />
 
+      {/* Top Logo Banner */}
+      <div className="w-full bg-white pt-[5.25rem] pb-4 sm:pb-6 border-b border-border/40 shadow-xs">
+        <div className="w-full max-w-[900px] mx-auto px-4 flex justify-center items-center">
+          <a href="/" title="Daniel Gunia Hausmeister- & Gartenservice" className="block w-full">
+            <img
+              src="https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796891979322-ajm3i5ta.png"
+              alt="Daniel Gunia Hausmeister- & Gartenservice Logo"
+              className="w-full h-auto max-w-[900px] object-contain mx-auto"
+              loading="eager"
+            />
+          </a>
+        </div>
+      </div>
+
       <div id="home" data-webild-section="HeroBoardFrame" data-webild-section-id="HeroBoardFrame-1" data-section="home">
         <HeroBoardFrame
-          className="bg-transparent"
+          className="bg-transparent pt-[clamp(2.5rem,4vw,4rem)]"
           tag="Zuverlässig & Termintreu"
           title="Hausmeister-, Garten- und Bauservice"
           description="Fachgerechte Objektbetreuung, Gartenpflege, Erdarbeiten und Montage im Unterallgäu. Ihr Partner in Bad Wörishofen."
@@ -59,8 +73,8 @@ export default function HomePage() {
               tag: "Grün & Winter",
               title: "Garten & Winterdienst",
               description: "Garten- und Grünflächenpflege sowie zuverlässiger Winterdienst (Räum- und Streudienst).",
-              imageSrc: "https://img.b2bpic.net/free-photo/man-farm-sewing-grass-with-lawn-mower_23-2148291051.jpg",
-              imageAlt: "Man at farm sewing grass with lawn mower",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796891979324-9fou91b0.png",
+              imageAlt: "Rasentraktor mit Schneeschild für den Winterdienst in Bad Wörishofen",
               href: "/garten-winterdienst",
               ctaText: "Mehr erfahren",
             },
@@ -97,7 +111,7 @@ export default function HomePage() {
                 },
                 {
                   label: "Öffnungszeiten",
-                  value: "Mo–Sa 8–17 Uhr",
+                  value: "Mo–Sa 8:00–17:00 Uhr",
                 },
               ],
             },
