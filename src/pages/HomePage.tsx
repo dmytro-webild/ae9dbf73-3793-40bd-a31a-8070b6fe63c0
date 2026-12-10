@@ -24,8 +24,8 @@ export default function HomePage() {
             text: "Jetzt anrufen",
             href: "tel:+4917641625877",
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/aerial-view-lush-green-lawn-bordered-by-dense-forest_1308-189497.jpg"
-          imageAlt="Grüne Rasenfläche und sauberes Grundstück"
+          imageSrc="https://img.b2bpic.net/free-photo/city-park_1127-3451.jpg"
+          imageAlt="city park"
           introDelay={1.2}
           kpis={[
             {
@@ -75,8 +75,8 @@ export default function HomePage() {
               tag: "Bau & Montage",
               title: "Bau & Montage",
               description: "Trockenbau, Bodenleger, Montage von Baufertigteilen, Abbruch, Gerüst-Montage & Kleintransporte.",
-              imageSrc: "https://img.b2bpic.net/free-photo/full-shot-construction-worker-holding-tool_23-2149328045.jpg",
-              imageAlt: "Bau- und Montagearbeiten",
+              imageSrc: "https://img.b2bpic.net/free-photo/heavy-machinery-used-construction-industry-engineering_23-2151307779.jpg",
+              imageAlt: "Heavy machinery used in construction industry and engineering",
               href: "/bau-montage",
               ctaText: "Mehr erfahren",
             },
