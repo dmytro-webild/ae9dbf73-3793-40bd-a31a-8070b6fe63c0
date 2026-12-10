@@ -2,7 +2,6 @@ import { useLayoutEffect, useRef, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import Media from "@/components/kit/Media";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -56,7 +55,15 @@ const FooterTrayWordmark = ({ brand, logoSrc, wordmark, columns = [], copyright,
         <div className="mx-auto grid w-[var(--container)] grid-cols-1 gap-x-[var(--gap)] gap-y-[clamp(2.5rem,5vw,3.5rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
           <motion.a {...rise(0)} href="/" aria-label={brand} className="flex w-fit min-w-0 items-start">
             {logoSrc ? (
-              <Media src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-[clamp(2rem,3vw,2.5rem)] w-auto max-w-[60vw] object-contain" />
+              <div className="relative h-[clamp(2.25rem,3vw,2.75rem)] aspect-[3.2/1] overflow-hidden shrink-0">
+                <img
+                  src={logoSrc}
+                  alt={brand}
+                  loading="lazy"
+                  decoding="async"
+                  className="absolute max-w-none w-[119%] h-auto left-[-9.5%] top-[-9.5%] object-contain"
+                />
+              </div>
             ) : (
               <p className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[1.2] tracking-[var(--heading-tracking)] [overflow-wrap:anywhere]">{brand}</p>
             )}

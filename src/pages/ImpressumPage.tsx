@@ -24,7 +24,7 @@ export default function ImpressumPage() {
           <div className="flex flex-col gap-[1.5rem] text-[length:var(--text-body)] leading-[1.6] text-muted-foreground">
             <div>
               <h2 className="mb-[0.5rem] font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[1.3] text-foreground">
-                Angaben gemäß § 5 TMG
+                Angaben gemäß § 5 DDG
               </h2>
               <p className="font-semibold text-foreground">Daniel Gunia Hausmeister- & Gartenservice</p>
               <p>Alpenstraße 34</p>
@@ -41,20 +41,18 @@ export default function ImpressumPage() {
 
             <div>
               <h2 className="mb-[0.5rem] font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[1.3] text-foreground">
-                Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV
+                Umsatzsteuer-ID
+              </h2>
+              <p>USt-IdNr.: [EINTRAGEN]</p>
+            </div>
+
+            <div>
+              <h2 className="mb-[0.5rem] font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[1.3] text-foreground">
+                Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
               </h2>
               <p>Daniel Gunia</p>
               <p>Alpenstraße 34</p>
               <p>86825 Bad Wörishofen</p>
-            </div>
-
-            <div className="border-t border-border pt-[1rem]">
-              <h3 className="mb-[0.5rem] font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[1.3] text-foreground">
-                Haftung für Inhalte
-              </h3>
-              <p>
-                Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
-              </p>
             </div>
 
             <div className="border-t border-border pt-[1rem]">
